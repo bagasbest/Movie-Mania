@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Movie Mania</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_favorites">Favorite</string>
+    <string name="nav_settings">Settings</string>
+    <string name="now_playing">Now Playing</string>
+    <string name="section_upcoming">Upcoming</string>
+    <string name="section_top_rated">Top Rated</string>
+    <string name="movie_detail">Movie Detail</string>
+    <string name="retry">Try again</string>
+    <string name="error_generic">Something went wrong</string>
+    <string name="no_favorites">No saved movies yet</string>
+    <string name="no_reviews">No reviews yet</string>
+    <string name="overview">Overview</string>
+    <string name="trailer">Trailer</string>
+    <string name="reviews">Reviews</string>
+    <string name="trailer_unavailable">Trailer unavailable</string>
+    <string name="open_youtube">Open in YouTube</string>
+    <string name="play_trailer">Play trailer</string>
+    <string name="add_favorite">Simpan ke favorit</string>
+    <string name="remove_favorite">Hapus dari favorit</string>
+    <string name="poster">Movie poster</string>
+    <string name="backdrop">Movie backdrop</string>
+    <string name="appearance">Appearance</string>
+    <string name="theme_hint">Choose how Movie Mania looks on your device</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+</resources>

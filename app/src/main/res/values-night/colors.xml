@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="placeholder">#FF2A2A2A</color>
+    <color name="bottom_nav_bg">#FF121212</color>
+    <color name="bottom_nav_active">#FFFFFFFF</color>
+    <color name="bottom_nav_inactive">#FF757575</color>
+    <color name="bottom_nav_divider">#FF2A2A2A</color>
+</resources>
